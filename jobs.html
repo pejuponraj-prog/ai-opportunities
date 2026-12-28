@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Real jobs and hackathon tasks</title>
+<meta name="description" content="Real freelance jobs and hackathon tasks: what they ask for, what we would do, and if we can do it.">
+<style>
+:root{--ink:#0b1437;--pink:#ff2e7e}*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:70px}body{margin:0;background:#fff;color:var(--ink);font:18px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.w{max-width:1180px;margin:auto;padding:0 max(4vw,16px)}h1,h2,h3,h4{margin:0;line-height:1.15;text-wrap:balance}a{color:inherit}:focus-visible{outline:4px solid var(--pink);outline-offset:3px}
+header{background:#2b1a8f;color:#fff;padding:clamp(40px,6vw,70px) 0}h1{font-size:clamp(38px,6.4vw,70px);font-weight:800;letter-spacing:-.02em;max-width:15ch}header p{max-width:54ch;margin:16px 0 0;font-size:20px}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;overflow-x:auto}nav div{display:flex;padding:0 max(2vw,4px)}nav a{flex:none;padding:15px;font-weight:600;font-size:16px;text-decoration:none}nav a:hover{background:var(--pink);color:var(--ink)}
+section{padding:48px 0 8px}h2{font-size:clamp(30px,4.6vw,46px);font-weight:800;margin-bottom:10px}section>p{max-width:70ch;margin:0 0 22px}
+article{border:3px solid var(--b);margin:0 0 22px}.top{background:var(--b);padding:20px 24px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}.top>div{flex:1 1 420px}.top h3{font-size:clamp(23px,2.8vw,30px)}.top p{margin:6px 0 0}
+.v{background:var(--ink);color:#fff;font-weight:700;padding:9px 16px}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 36px;padding:22px 24px 6px}h4{font-size:20px;margin-bottom:8px}ul,ol{margin:0;padding-left:22px}li+li{margin-top:6px}.why{padding:12px 24px 20px;margin:0}.why a{font-weight:700}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px}th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:2px solid #d9dcea}th{background:var(--ink);color:#fff}td:first-child{font-weight:700}
+.note{background:#fff2d1;padding:18px 22px;margin:0 0 22px!important;max-width:none!important}footer{background:var(--ink);color:#fff;padding:32px 0;margin-top:48px}footer p{margin:0;max-width:75ch}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr);gap:22px}.top,.cols,.why{padding-left:18px;padding-right:18px}}
+</style></head><body>
+<header><div class="w"><h1>Real jobs and hackathon tasks</h1><p>For each one: what the client asks for, what we would do, and if we can do it.</p><p><b>Research by Ponraj Asirwadam Paulraj, 28 December 2026</b></p></div></header>
+<nav aria-label="Sections"><div><a href="./">Main page</a><a href="#short">Quick view</a><a href="#jobs">Freelance jobs</a><a href="#tasks">Hackathon tasks</a><a href="#next">What to decide</a></div></nav>
+<main class="w">
+<section id="short"><h2>Quick view</h2><p>Our answers are for a small team with a software tester, AI coding tools and some developer help. If the team has other skills, some answers will change.</p><div class="tw"><table><thead><tr><th>Job or task</th><th>Pay or prize</th><th>Can we do it?</th></tr></thead><tbody id="q"></tbody></table></div></section>
+<section id="jobs"><h2>Freelance jobs</h2><p class="note">These are real posts. The requests are written here in simple words, and the link opens the client's own text. Closing dates are close to exact, but posts can close early. Read the full post before you bid.</p><div id="j"></div></section>
+<section id="tasks"><h2>Hackathon tasks</h2><div id="h"></div></section>
+<section id="next"><h2>What to decide</h2><p>Our suggestion, in this order:</p><ol><li><b>Start with the Twilio hackathon.</b> There are four weeks left, and the demo can be sold later as a phone service.</li><li><b>Bid on one small testing job</b>, such as the Java app. The aim is a first review, not profit.</li><li><b>Build one lead routing demo in n8n.</b> Jobs of this type pay much more than small chatbot jobs.</li><li><b>Do not take very large jobs with a small budget.</b> They can lose money.</li></ol></section>
+</main>
+<footer><div class="w"><p>Research by Ponraj Asirwadam Paulraj, done with the help of AI tools. Jobs, prices and dates change quickly, so check the original post. The answers are our opinion.</p></div></footer>
+<script>
+{
+// title, place, pay, closing, verdict, they ask, we do, reason, link
+const J=[
+["Test a Java desktop app","Freelancer","₹1,500 to ₹12,500 in total. The average bid is about $63.","About 1 January. 100 bids.","Yes",
+["Test a desktop app made with Swing or JavaFX.","Check that buttons, forms and screens work.","Report layout and ease-of-use problems.","Test login, logout, and adding, changing, saving and deleting records.","Test the main task from start to end.","Give automated tests that run alone, and bug reports with clear steps."],
+["Write a test case list for each flow.","Test by hand and record each bug with steps and a screenshot.","Automate the main flows with a Java GUI test tool. Playwright does not work here, because it tests web pages.","Send one short report."],
+"The manual part is easy for a tester. The Java automation needs some learning. The pay is low, so do it only to get a review.","https://www.freelancer.com/projects/javafx/test-java-desktop-gui-flows"],
+["Automate a web flow with Playwright","Freelancer","₹100 to ₹400 an hour","About 29 December, in the morning. 88 bids.","Yes, but the pay is too low",
+["Turn a manual web flow into an automated test.","Use Playwright with TypeScript.","Cover every step, up to the success message at the end.","The test must run in VS Code and be easy to change later."],
+["Ask for the web address, a test login and the exact steps.","Write one page file for each screen and one test for the full flow.","Check the success message.","Add a short guide on how to run it."],
+"This fits our skill very well. But the average bid is only about $2 an hour, and it closes very soon. Use it as a practice task, and look for the same work at a better price.","https://www.freelancer.com/projects/automation/automate-end-end-playwright-flow"],
+["Senior manual tester","Freelancer","₹500 to ₹1,000 an hour. The average bid is about $7 an hour.","About 3 January. 28 bids.","Yes, with an experienced tester",
+["Six or more years of testing on web, mobile and online shops.","Test functions, screens, content and different screen sizes.","Write test cases and follow bugs until they are fixed.","Test APIs, and write basic Selenium tests.","Lead a test team, talk to clients and handle many shop projects."],
+["Offer one senior tester as the main contact.","Show sample test cases, a bug report and a test summary.","Run API tests and repeat tests before each release."],
+"The work is normal testing work. Online shop and mobile experience must be real, so do not claim it if the tester does not have it. The hourly pay is low for the UK.","https://www.freelancer.com/projects/api-testing/senior-manual-testing-specialist"],
+["Check a shop advert system before launch","Freelancer","$600 fixed","About 3 January. 214 bids.","No, not as a company",
+["Review a system where shops create and pay for printed adverts.","Say what is ready for paying customers and what is not. No building or fixing.","Give a report, a pass or fail test list, the ten biggest problems, a one-page risk list and written answers.","Finish the first four parts in seven days.","Have real experience with PHP 8, PostgreSQL and Stripe payments."],
+["One person would test sign-up, payment, failed payment, double payment and the QR scan.","Record proof for each pass or fail.","Rank the problems by risk and write the report in simple English."],
+"The client accepts individuals only, not agencies. AI tools may not see the client's code without written permission. But it is a very good model: we can sell this same launch check to other companies.","https://www.freelancer.com/projects/postgresql/independent-pre-launch-review-php"],
+["Telegram bot that answers customers","Freelancer","$2 to $8 an hour","About 2 January. 21 bids.","Yes",
+["Make a Telegram bot that replies to customers by itself.","Use only the client's own list of questions and answers.","Understand the meaning, even if the words are different.","Give a short guide for changing the list."],
+["Keep the questions in a Google Sheet, so the client can edit it.","Use AI to match the question with the nearest answer.","If there is no good match, pass the chat to a person.","Test with 50 different questions."],
+"It is a small and clear job. The client writes in Indonesian, so language is a problem. The pay is low, but the same bot can be sold to local businesses.","https://www.freelancer.com/projects/chatbot/bot-telegram-balas-pelanggan"],
+["WhatsApp automation","Freelancer","£10 to £20 in total","About 1 January. 115 bids.","Yes, but the pay is too low",
+["Create or connect an automatic WhatsApp flow.","It must be reliable and easy to manage later.","Explain the method, the tools and what you need from the client."],
+["Ask what the messages should do. The post does not say.","Connect the official WhatsApp Business service to n8n or a similar tool.","Add replies, a hand-over to a person and a short guide."],
+"The skill is right, but £20 does not pay for the work. The client is in Birmingham, so one polite offer with a fair price is possible.","https://www.freelancer.com/projects/automation/build-whatsapp-automation"],
+["Lead routing for a freight company","Upwork","$2,800 fixed","The date is not shown. It may be closed.","Yes, with a developer",
+["Build a system that sends each new freight enquiry to the right company without manual work.","Use n8n, Twilio, Stripe and links between systems."],
+["Receive the enquiry and check that it is complete.","Match it by place, load type and price.","Send it by text message and take the payment.","Send it to the next company if nobody replies.","Test failed payments and double messages."],
+"This is the best paid job on this list that fits a small team. Only a short text was public, so more details are needed. The link opens the list of n8n jobs, not the single post.","https://www.upwork.com/freelance-jobs/n8n/"],
+["Guide: learn coding with ChatGPT","Freelancer","₹12,500 to ₹37,500. The average bid is about $191.","About 1 January. 57 bids.","Yes",
+["Write a beginner guide on using ChatGPT to learn coding.","Explain arrays, pointers, functions and structures.","Explain programs line by line, and show how to find errors.","Add practice questions, quizzes and sample prompts.","Show explanations in other languages, such as Hindi and Marathi."],
+["Ask for the file type, the number of pages and the coding language.","Write seven short chapters with tested code.","Ask a Hindi and a Marathi speaker to check those parts."],
+"Teaching experience helps here. No difficult coding is needed. It is the easiest job on this list to finish well.","https://www.freelancer.com/projects/chatbot/create-chatgpt-coding-learning-guide"],
+["Full system for a lawn care company","Freelancer","$750 to $1,500 in total","About 29 December. 523 bids.","No",
+["A public website with instant quotes and payment.","A customer area, an admin system and a mobile app that works without internet.","Work planning, subcontractor payments and reports.","Links to Stripe, Xero, maps, weather and text messages.","More than 15 user roles and 78 acceptance tests.","Ready for April 2027."],
+["We would not bid.","Learn from it: a smaller part, such as an instant quote page, can be a product for local garden companies."],
+"This is many months of work for a team. The budget does not match it. It is a good example of a job to avoid.","https://www.freelancer.com/projects/web-development/build-custom-field-service-operating"]];
+const H=[
+["Twilio Voice AI","Devpost","$30,000 in total. First prize is $7,500 in each track.","25 January 2027, 5 pm Pacific time","Yes, our first choice",
+["Build an AI agent that talks with people on a real phone call.","Choose one track: an agent that does real work, or a character that talks to callers.","Use Twilio for the call and your own AI model for the thinking.","Send a public code link with an open source licence, a video under three minutes, a description and a phone number that judges can call."],
+["Build a booking agent for a dentist or a garage.","It answers, asks the day and time, checks a calendar and books.","It passes the call to a person when it is not sure.","A tester makes 50 test calls with noise, different accents and wrong answers."],
+"It needs one developer. Good testing can make our entry stronger than others. After the event, the same agent can be sold.","https://twilio.devpost.com/"],
+["Hackmas 2026","Context.dev","$70,000 in total. First prize is $22,000.","20 January 2027, 10 am Pacific time","Maybe",
+["Make a new digital product and sell it before the closing date.","Use Context.dev somewhere in the product.","Work in a team of one to three.","Show real payment records. The highest profit wins.","Work or sales from before 20 December are not allowed."],
+["Make a small paid tool, such as a website check report for small shops.","Sell it to people we already know in the first week."],
+"Building is possible, but selling in three weeks is hard. Enter only if someone in the team can sell.","https://hackmas.dev/"],
+["Open Agentic Web Challenge","Devpost, by Cognizant","$10,000 in total. First prize is $5,000.","11 January 2027, 4 pm UK time","Maybe, but time is short",
+["Build a public, open source website with AI agents that run in the browser.","Add a JSON file that describes the agents and what they can do.","Add a screen where people or other agents can use them.","Send the website link, screenshots and a video under two minutes with your own voice."],
+["Make a simple site for one service, such as a tutor finder.","One agent answers questions and another checks free times.","Start from the example code that the organiser gives."],
+"Two weeks is short for a team that is new to this. It needs a strong web developer.","https://cognizant-agenticweb.devpost.com/"],
+["Learn AR with SPECS","Devpost, by Snap","$2,500 in total. First prize is $1,250.","25 January 2027, 10 pm UK time","Yes, for learning",
+["Design a new app for AR glasses, with an AI coding agent.","Use Lens Studio. You do not need the glasses.","Put the planning files in the code folder.","Send a video under two minutes, the code and a short description."],
+["Make a simple learning app, such as 3D shapes for school maths.","Let the AI agent write the code, and test every step in the preview."],
+"It suits beginners. The prize is small, and AR work is harder to sell to normal businesses.","https://learn-specs.devpost.com/"],
+["DeveloperWeek 2027","Devpost","$13,000 cash in sponsor tasks, plus a main prize that is not cash","25 January to 11 February 2027","Decide in January",
+["Build a new web or mobile app.","Sponsor tasks are optional. Each one pays $1,000 to a winner.","Judges look at progress, the problem it solves, and if it could become a company."],
+["Register now.","Read the sponsor tasks when they come out in January.","Choose one task that is close to our work."],
+"The details of the sponsor tasks are not public yet, so we cannot say yes or no.","https://developerweek-2027-hackathon.devpost.com/"]];
+const C=['#4fe0b0','#5cc8ff','#ffd23f','#ff9d7a','#c3a6ff','#b9ec4f','#8fa8ff','#ff8cc0'],g=i=>document.getElementById(i),l=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+const card=(p,s)=>(x,i)=>`<article id="${p}${i}" style="--b:${C[i%8]}"><div class="top"><div><h3>${x[0]}</h3><p><b>${x[1]}.</b> ${x[2]}</p><p><b>Closes:</b> ${x[3]}</p></div><span class="v">${x[4]}</span></div><div class="cols"><div><h4>What they ask for</h4>${l(x[5])}</div><div><h4>What we would do</h4>${l(x[6])}</div></div><p class="why"><b>Can we do it?</b> ${x[7]} <a href="${x[8]}">${s}</a></p></article>`;
+g('j').innerHTML=J.map(card('j','Open the job')).join('');g('h').innerHTML=H.map(card('h','Open the event')).join('');
+g('q').innerHTML=[...J.map((x,i)=>[x,'j'+i]),...H.map((x,i)=>[x,'h'+i])].map(([x,k])=>`<tr><td><a href="#${k}">${x[0]}</a></td><td>${x[2]}</td><td>${x[4]}</td></tr>`).join('');
+}
+</script></body></html>
